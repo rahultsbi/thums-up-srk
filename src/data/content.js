@@ -77,6 +77,15 @@ export const asks = [
   ['Vriddhi Patwa', 'Sir, you’ve done almost everything, action, romance, adventure. Is there literally anything you’re actually bad at or are you just flexing on us at this point?'],
 ];
 
+// Distribution (deck 53 names the pages only). Handles, profile pictures and follower counts are ours, from public
+// trackers (instastatistics, Qoruz, YouTube) on 22 Dec 2026. Ultra Bollywood is a YouTube channel (no Instagram found).
+const pg = (name, handle, img, followers, yt = false) => ({ name, handle, img, followers, yt });
+export const pages = [
+  ['Seeding pages', [pg('Log Kya Sochenge', 'log.kya.sochenge', 'log-kya-sochenge', 7.1), pg('Laughter Colours', 'laughtercolours', 'laughter-colours', 4.1), pg('The Indian Sarcasm', 'theindiansarcasm', 'the-indian-sarcasm', 3.5)]],
+  ['Pap pages', [pg('Instant Bollywood', 'instantbollywood', 'instant-bollywood', 45.9), pg('Viral Bhayani', 'viralbhayani', 'viral-bhayani', 16), pg('Manav Manglani', 'manav.manglani', 'manav-manglani', 8.6)]],
+  ['Clipper pages', [pg('Filmygyan', 'filmygyan', 'filmygyan', 32.7), pg('Moviefied', 'movifiedbollywood', 'moviefied', 0.874), pg('Ultra Bollywood', 'UltraBollywood', 'ultra-bollywood', 48.1, true)]],
+];
+
 export const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const creatorByName = (name) => creators.find((x) => x.name === name);
 export const fmtFollowers = (m) => (m >= 1 ? `${+m.toFixed(1)}M` : `${+(m * 1000).toFixed(1)}K`);

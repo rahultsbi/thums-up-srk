@@ -8,7 +8,7 @@ import * as slides from './sections/slides.js';
 import './variants/storm.css';
 import storm from './variants/storm.js';
 import * as track from './track.js';
-import { moments, cohorts, creators, hosts, asks, slug, creatorByName, fmtFollowers } from './data/content.js';
+import { moments, cohorts, creators, hosts, asks, pages, slug, creatorByName, fmtFollowers } from './data/content.js';
 
 // One look: Storm Night, as on the Thunder Land site. / and /storm serve this page (vercel.json).
 
@@ -27,6 +27,7 @@ const lists = {
   'crew-pop-2': () => crew(pop.slice(10)),
   'crew-friends': () => crew(creators.filter((c) => c.cohort === 'friends')),
   'crew-thrill': () => crew(creators.filter((c) => c.cohort === 'thrill')),
+  pages: () => pages.map(([group, list]) => `<div data-reveal><h3>${group}</h3><ul class="pg">${list.map((p) => `<li><img src="/img/pg-${p.img}.webp" alt="" /><b>${p.name}</b><small>@${p.handle}${p.yt ? ' · YouTube' : ''}</small><span class="fol"><i>${fmtFollowers(p.followers)}</i> ${p.yt ? 'subscribers' : 'followers'}</span></li>`).join('')}</ul></div>`).join(''),
   hosts: () => hosts.map((h) => `<li data-reveal><figure class="frame"><img src="/img/${h.img}.webp" alt="" /></figure><div><h3>${h.name}</h3><p class="fol"><i>${fmtFollowers(h.followers)}</i> Instagram followers</p><dl class="notes"><dt>Style</dt><dd>${h.style}</dd></dl></div></li>`).join(''),
   asks: () => asks.map(([name, ask]) => `<li data-reveal>${photo(name)}<div><b>${name}</b> <small>@${creatorByName(name).handle}</small><p>${ask}</p></div></li>`).join(''),
 };

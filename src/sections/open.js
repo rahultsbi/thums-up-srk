@@ -3,9 +3,10 @@ import { config, next, reduced } from '../deck.js';
 import { strike as sky } from '../lightning.js';
 import { glass, cue } from '../sound.js';
 
-// Slide 0 · Break the glass. The deck's opening line waits, blurred, behind a pane of glass.
-// First click: the glass cracks from the middle and shatters outward, thunder, and the line slams forward.
-// The shatter is a build in the slide's timeline, so the clicker drives it and ← puts the glass back.
+// Slide 0 · Break the glass. February 2027's calendar waits, blurred, behind a pane of glass.
+// First click: the glass cracks from the middle and shatters outward, thunder, and the 10th gets a red ring.
+// Second click: the calendar zooms into the 10th and the deck's opening line comes in over it.
+// Both are builds in the slide's timeline, so the clicker drives them and ← plays them back.
 
 const RAYS = 14;
 
@@ -38,6 +39,10 @@ export function build(tl, el) {
   const cx = W * 0.5;
   const cy = H * 0.5;
   const { polys, rays, rings, at } = shards(cx, cy, W, H);
+  const cal = el.querySelector('.cal');
+  const day = cal.querySelector('.is-day');
+  const ring = day.querySelector('circle');
+  const line = el.querySelector('.open-line');
 
   // cracks: jagged lines along each ray, and the inner ring
   cracks.setAttribute('viewBox', `0 0 ${W} ${H}`);
@@ -51,6 +56,8 @@ export function build(tl, el) {
   gsap.set(lines, { strokeDasharray: 1, strokeDashoffset: 1 });
   gsap.set(pieces, { opacity: 0 });
   gsap.set(behind, { filter: 'blur(12px)' }); // behind the glass until it breaks
+  gsap.set(ring, { strokeDasharray: 1, strokeDashoffset: 1 });
+  gsap.set(line, { opacity: 0 });
 
   // Arrive: the title glows through the glass, the hint pulses.
   tl.fromTo(behind, { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 1.4, ease: 'power2.out' }, 0)
@@ -76,11 +83,28 @@ export function build(tl, el) {
   });
   tl.fromTo(behind, { filter: 'blur(12px)' }, { filter: 'blur(0px)', duration: 0.5, immediateRender: false }, 'break+=0.2')
     .fromTo('.flash', { opacity: 0 }, { opacity: 0.7, duration: 0.07, yoyo: true, repeat: 1, ease: 'none', immediateRender: false }, 'break+=0.3')
-    .fromTo(behind.querySelector('.open-line'), { scale: 1.08 }, { scale: 1, duration: 0.9, ease: 'expo.out', immediateRender: false }, 'break+=0.25');
+    .fromTo(cal, { scale: 1.08 }, { scale: 1, duration: 0.9, ease: 'expo.out', immediateRender: false }, 'break+=0.25')
+    .to(ring, { strokeDashoffset: 0, duration: 0.7, ease: 'power2.inOut' }, 'break+=0.9')
+    .fromTo(day, { scale: 1 }, { scale: 1.12, duration: 0.18, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false }, 'break+=1.5')
+    .addLabel('zoom', '>');
+
+  // Click: fly into the 10th (layout offsets, not screen boxes: the slide may be mid-scale when this is built),
+  // leave it as a ghost behind the line.
+  const dx = day.offsetLeft + day.offsetWidth / 2;
+  const dy = day.offsetTop + day.offsetHeight / 2;
+  tl.set(cal, { transformOrigin: `${dx}px ${dy}px` }, 'zoom')
+    .to(cal, { x: W / 2 - (cal.offsetLeft + dx), y: H / 2 - (cal.offsetTop + dy), scale: (H * 0.8) / day.offsetHeight, duration: 1.2, ease: 'power3.inOut' }, 'zoom')
+    .to(cal, { opacity: 0.12, duration: 0.6 }, 'zoom+=0.7')
+    .fromTo(line, { opacity: 0, y: 40, filter: 'blur(10px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.9, ease: 'power3.out', immediateRender: false }, 'zoom+=0.8');
 }
 
 export function init() {
   const el = document.getElementById('open');
+  // February 2027 starts on a Monday and has 28 days: four full weeks
+  el.querySelector('.cal-grid').innerHTML = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => `<li class="cal-dow">${d}</li>`).join('')
+    + Array.from({ length: 28 }, (_, i) => (i === 9
+      ? '<li class="cal-day is-day">10<svg class="cal-ring" viewBox="0 0 100 100" preserveAspectRatio="none"><circle cx="50" cy="50" r="46" pathLength="1" /></svg></li>'
+      : `<li class="cal-day">${i + 1}</li>`)).join('');
   // a click anywhere on the glass breaks it (and, once broken, moves on, like the clicker)
   el.addEventListener('click', () => next());
 }

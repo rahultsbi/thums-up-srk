@@ -36,3 +36,19 @@
   middleware.js from 0b06b0f and put the logout button back.
 - Login page fix (for when it's back): with the email box focused, autofill showed the browser's light blue under
   white text. Added an autofill + focus rule and a dark colour scheme for the inputs.
+
+## 23 Dec 2026: team feedback (Stefy, Saurabh on WhatsApp), local
+- Opener: February 2027's calendar behind the glass; breaking it rings the 10th in red; the next click zooms into the
+  10th and the line ("On 10th of February… the internet will…") comes in over a ghost of it.
+- Teaser: "a night before on social media" in red, so the slide isn't all white.
+- Meet and greet: the lines on the left, SRK on stage with ten creators on the right (`meet-srk.webp`, a square crop
+  of image112 from hidden slide 70, the team's own "SRK × Thums Up" render; that slide is an older Toofani version,
+  not the budget).
+- Activations: the infinite wall picture had "Activate Windows" baked in; replaced with the clean copy from the
+  Thunder Land site (`photo-infinite-wall.webp`). The photographer (billboard) picture stays, as Saurabh asked.
+- Distribution: page cards like the creators (profile picture, name, @handle, followers). The deck names the pages
+  only; handles, pictures and counts are ours, from public trackers on 22 Dec (instastatistics, Qoruz, YouTube):
+  Log Kya Sochenge 7.1M, Laughter Colours 4.1M, The Indian Sarcasm 3.5M, Instant Bollywood 45.9M, Viral Bhayani 16M,
+  Manav Manglani 8.6M, Filmygyan 32.7M, Moviefied (@movifiedbollywood) 874K, Ultra Bollywood 48.1M YouTube
+  subscribers (no Instagram account found). Flag to the team to confirm.
+- Checked: 1920 and 1280 shots, phone (opener, meet, distribution), smoke PASS on the dev server (50 clicks).
