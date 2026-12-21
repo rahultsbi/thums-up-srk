@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en" class="is-loading" data-variant="storm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Thunderverse: 50 years of thunder ft. SRK · Thums Up pitch</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 13'%3E%3Cpath fill='%23D9141E' d='M6 0 0 7.5h4.2L3 13l7-8.1H5.6z'/%3E%3C/svg%3E" />
+  <!-- Until the stylesheet arrives: a dark screen, never raw HTML. -->
+  <style>html{background:#050A24} body{visibility:hidden}</style>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="flash" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#open" aria-label="Thums Up: The Thunderverse, back to the start"><img src="/img/thums-up-logo.webp" alt="" /><span>The Thunder&shy;verse</span></a>
+    <nav class="nav" id="chapters" aria-label="Chapters">
+      <a href="#glance">Evening</a>
+      <a href="#ecosystem">Creators</a>
+      <a href="#host">Host</a>
+      <a href="#ch-opening">Opening</a>
+      <a href="#ch-smoke">VR</a>
+      <a href="#ch-interaction">Interaction</a>
+      <a href="#ch-reveal">4D reveal</a>
+      <a href="#closing-1">Closing</a>
+      <a href="#look">Venue</a>
+      <a href="#seeding">Social</a>
+      <a href="#timeline">Timeline</a>
+    </nav>
+    <p class="chapter-label label" aria-live="polite"></p>
+    <div class="hdr-tools">
+      <img class="tsbi" src="/img/tsbi-logo.webp" alt="TSBI, the small big idea" />
+      <button class="sound-btn" type="button" aria-pressed="true" aria-label="Sound on"><i></i><i></i><i></i></button>
+      <a class="logout-btn" href="/logout" aria-label="Log out" title="Log out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="chapters">Menu</button>
+    </div>
+    <span class="progress" aria-hidden="true"></span>
+  </header>
+
+  <main>
+    <!-- 1 · BREAK THE GLASS: the deck's opening line (deck 1) behind a pane of glass -->
+    <section id="open" class="slide open" data-label="Break the glass" data-chapter="">
+      <div class="open-behind">
+        <p class="open-line display">On 10th of February… the internet will scout, hunt and watch an ad on&nbsp;YouTube.</p>
+      </div>
+      <div class="glass" aria-hidden="true"><div class="glass-pane"></div><svg class="cracks"></svg><div class="shards"></div></div>
+      <button class="glass-hint" type="button"><span>Break the glass</span><small>Chase the thunder</small></button>
+    </section>
+
+    <!-- 2 · THE NIGHT BEFORE (deck 2) -->
+    <section id="teaser" class="slide statement" data-label="The night before" data-chapter="">
+      <p class="statement-line display" data-reveal>But what is it that the audience saw a night before on social media that got them so excited, that they went hunting for this&nbsp;ad?</p>
+    </section>
+
+    <!-- 3 · THE THUNDERVERSE (deck 3) -->
+    <section id="title" class="slide title-slide" data-strike data-label="The Thunderverse" data-chapter="The Thunderverse">
+      <div class="title-copy">
+        <h1 data-reveal>The Thunderverse</h1>
+        <p class="title-sub" data-reveal>An event celebrating 50 years of thunder.</p>
+        <p class="title-ft" data-reveal>ft. Shahrukh Khan <span>and India’s 50 top creators.</span></p>
+        <p class="title-where label" data-reveal>Grand Hyatt, Kochi · 9/10 February 2027</p>
+      </div>
+      <img class="title-logo" src="/img/thums-up-logo.webp" alt="Thums Up" data-reveal />
+    </section>
+
+    <!-- 4 · THE EVENING AT A GLANCE (deck 4) -->
+    <section id="glance" class="slide glance" data-label="The evening at a glance" data-chapter="The evening">
+      <div class="slide-head">
+        <p class="label" data-reveal>Run of show</p>
+        <h2 data-reveal>The evening at a glance.</h2>
+      </div>
+      <ol class="moments" data-list="moments"></ol>
+      <p class="srk-note" data-reveal><i aria-hidden="true"></i>SRK on stage: about 1.5 hours (moments 05–09)</p>
+    </section>
+
+    <!-- 5 · THE CREATOR ECOSYSTEM (deck 5) -->
+    <section id="ecosystem" class="slide ecosystem" data-strike data-label="The creator ecosystem" data-chapter="Creators">
+      <div class="slide-head">
+        <p class="label" data-reveal>The creator ecosystem</p>
+        <h2 data-reveal>50 creators in four cohorts.</h2>
+        <p class="lede" data-reveal>Chosen for one job: unlock the film the next day.</p>
+      </div>
+      <ol class="cohorts" data-list="cohorts"></ol>
+      <p class="eco-total" data-reveal>Combined reach: <b>170M+</b> followers <span>·</span> Total: <b>50</b> creators</p>
+    </section>
+
+    <!-- 6 · INTERNET REACH DRIVERS (deck 6–7) -->
+    <section id="reach" class="slide crew-slide" data-label="Internet reach drivers" data-chapter="Creators">
+      <div class="slide-head">
+        <p class="label" data-reveal>Top 14 · Internet reach drivers</p>
+        <h2 data-reveal>Internet reach drivers.</h2>
+        <p class="lede" data-reveal>The 14 biggest creators in India, who make the drop impossible to miss.</p>
+      </div>
+      <div class="crew-box"><ul class="crew" style="--cols: 7; --rows: 2" data-list="crew-reach"></ul></div>
+    </section>
+
+    <!-- 7 · POP CULTURE (deck 8–9) -->
+    <section id="pop" class="slide crew-slide" data-label="Pop culture 1/2" data-chapter="Creators">
+      <div class="slide-head">
+        <p class="label" data-reveal>Top 22 · Pop culture</p>
+        <h2 data-reveal>Pop culture.</h2>
+        <p class="lede" data-reveal>Top creators who are relevant with the current trends, with the loudest, fastest reactions.</p>
+      </div>
+      <div class="crew-box"><ul class="crew" style="--cols: 5; --rows: 2" data-list="crew-pop-1"></ul></div>
+    </section>
+
+    <!-- 8 · POP CULTURE, CONTINUED (deck 9–10) -->
+    <section id="pop-2" class="slide crew-slide" data-label="Pop culture 2/2" data-chapter="Creators">
+      <div class="slide-head">
+        <p class="label" data-reveal>Top 22 · Pop culture · continued</p>
+      </div>
+      <div class="crew-box"><ul class="crew" style="--cols: 5; --rows: 2" data-list="crew-pop-2"></ul></div>
+    </section>
+
+    <!-- 9 · FRIENDS OF THUMS UP (deck 11–12) -->
+    <section id="friends" class="slide crew-slide" data-label="Friends of Thums Up" data-chapter="Creators">
+      <div class="slide-head">
+        <p class="label" data-reveal>Top 5 · Friends of Thums Up</p>
+        <h2 data-reveal>Friends of Thums&nbsp;Up.</h2>
+        <p class="lede" data-reveal>Creators who have worked with Thums Up the longest, the brand’s own voices.</p>
+      </div>
+      <div class="crew-box"><ul class="crew" style="--cols: 5; --rows: 1" data-list="crew-friends"></ul></div>
+    </section>
+
+    <!-- 10 · THRILL SEEKERS (deck 13–15) -->
+    <section id="thrill" class="slide crew-slide" data-label="Thrill seekers" data-chapter="Creators">
+      <div class="slide-head">
+        <p class="label" data-reveal>Top 9 · Thrill seekers</p>
+        <h2 data-reveal>Thrill seekers.</h2>
+        <p class="lede" data-reveal>Action, adventure and fitness creators, who carry the brand’s adrenaline.</p>
+      </div>
+      <div class="crew-box"><ul class="crew" style="--cols: 5; --rows: 2" data-list="crew-thrill"></ul></div>
+    </section>
+
+    <!-- 11 · THE HOST (deck 16) -->
+    <section id="host" class="slide host" data-strike data-label="The host" data-chapter="Host">
+      <div class="slide-head">
+        <p class="label" data-reveal>Two options</p>
+        <h2 data-reveal>The host.</h2>
+      </div>
+      <ul class="host-cards" data-list="hosts"></ul>
+    </section>
+
+    <!-- 12 · THE WARMING UP (deck 17) -->
+    <section id="ch-opening" class="slide chapter" data-strike data-label="The warming up: opening act" data-chapter="Opening act">
+      <p class="label" data-reveal>The warming up</p>
+      <h2 data-reveal>Opening act.</h2>
+    </section>
+
+    <!-- 13 · OPENING ACT: REBLE (deck 18) -->
+    <section id="reble" class="slide perf" data-label="Opening act: Reble" data-chapter="Opening act">
+      <div class="perf-copy">
+        <div class="slide-head">
+          <p class="label" data-reveal>The opening act</p>
+          <h2 data-reveal>Reble.</h2>
+        </div>
+        <dl class="notes" data-reveal>
+          <dt>What happens</dt><dd>The host invites the artist on the stage for a quick performance to set the vibe.</dd>
+          <dt>Why Reble?</dt><dd>One of the exciting new voices in Indian hip-hop, Reble (Daiaphi Lamare) brings fierce lyricism. Having gained national recognition through blockbuster soundtracks like Dhurandhar and Lokah, with tracks like Run Down The City - Monica and Naal Nachna.</dd>
+        </dl>
+        <ul class="figs" data-reveal>
+          <li><b>4.6M+</b>monthly Spotify listeners</li>
+          <li><b>100M+</b>Spotify streams on Aari Aari</li>
+          <li><b>91M+</b>Spotify streams on Run Down The City - Monica</li>
+          <li><b>32M+</b>Spotify streams on Move - Yeh Ishq Ishq</li>
+        </ul>
+      </div>
+      <figure class="zoomable perf-photo" data-reveal style="--ar: 735 / 920"><div class="frame"><img src="/img/act-reble.webp" alt="Reble in a white suit and hat" /></div></figure>
+      <figure class="perf-video" data-reveal><video src="/video/act-reble.mp4" poster="/video/act-reble.webp" muted loop playsinline preload="none"></video></figure>
+    </section>
+
+    <!-- 14 · CHAPTER 2: SMOKE & MIRRORS (deck 19) -->
+    <section id="ch-smoke" class="slide chapter" data-strike data-label="Chapter 2: Smoke & Mirrors" data-chapter="Smoke &amp; Mirrors">
+      <p class="label" data-reveal>Chapter 2</p>
+      <h2 data-reveal>Smoke &amp; Mirrors.</h2>
+    </section>
+
+    <!-- 15 · THUNDERVERSE VR (deck 20–29): ten frames, one per click -->
+    <section id="vr" class="slide vr" data-label="Thunderverse VR" data-chapter="Smoke &amp; Mirrors">
+      <div class="slide-head">
+        <p class="label" data-reveal>Thunderverse VR · 50 years + the film’s world</p>
+      </div>
+      <div class="frames-stage">
+        <div class="frames-shots frame" data-reveal>
+          <img src="/img/vr-01.webp" alt="Creators in VR headsets under a Wear. Experience. Feel the thunder. screen" />
+          <img src="/img/vr-02.webp" alt="A virtual hall of Thums Up history, 1977 onwards" />
+          <img src="/img/vr-03.webp" alt="Bottles and campaigns from every decade along a glowing corridor" />
+          <img src="/img/vr-04.webp" alt="The audience in headsets facing today's stage" />
+          <img src="/img/vr-05.webp" alt="SRK walks out through smoke and pyro, seen in VR" />
+          <img src="/img/vr-06.webp" alt="SRK points out of a VR headset view" />
+          <img src="/img/vr-07.webp" alt="The host on stage as the audience take off their headsets" />
+          <img src="/img/vr-08.webp" alt="SRK on stage in front of them, arms wide" />
+          <img src="/img/vr-09.webp" alt="SRK under the SRK × Thums Up screen as the crowd cheers" />
+          <img src="/img/vr-10.webp" alt="The host back on stage beside SRK" />
+        </div>
+        <ol class="frames-steps" data-reveal>
+          <li>People are made to wear VR sets.</li>
+          <li>The film transports them to the world of Thums Up.</li>
+          <li>The packaging evolution, the ad evolution, the brand ambassadors.</li>
+          <li>The video ends on today’s stage… the visual matching what they saw before the devices were worn.</li>
+          <li>They see smoke and pyro, and SRK walking onto the stage, in VR…</li>
+          <li>Even though it’s VR, people go crazy… because Shahrukh.</li>
+          <li>The video ends; the host asks them to slowly remove the VR glasses.</li>
+          <li>And there it is… SRK standing in front of them, in blood, skin and flesh.</li>
+          <li>Their virtual dreams have just come true.</li>
+          <li>The host comes back on stage.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 16 · CHAPTER 3: THE COVETED INTERACTION (deck 30) -->
+    <section id="ch-interaction" class="slide chapter" data-strike data-label="Chapter 3: The coveted interaction" data-chapter="Interaction">
+      <p class="label" data-reveal>Chapter 3</p>
+      <h2 data-reveal>The coveted interaction.</h2>
+    </section>
+
+    <!-- 17 · NOT A MEET AND GREET (deck 31–34): one line per click -->
+    <section id="meet" class="slide meet" data-label="Ours cannot be a meet and greet" data-chapter="Interaction">
+      <ol class="beats">
+        <li class="beat"><b>SRK just did a meet and greet.</b> <span>Ours cannot be the same.</span></li>
+        <li class="beat"><b>The pose, the hug, the handshake.</b> <span>It’s all done.</span></li>
+        <li class="beat"><b>We give the creators the opportunity to co-create with him:</b> <span>his art, his dance, his romance, his wit, his action.</span></li>
+        <li class="beat"><b>Imagine 10 creators from the crowd get to meet him and ask him a crazy wish…</b> <span>something that aligns with their genre.</span></li>
+      </ol>
+    </section>
+
+    <!-- 18 · THE TOOFANI MOMENT: UNLOCKED (deck 35) -->
+    <section id="toofani" class="slide split toofani" data-label="The Toofani moment: unlocked" data-chapter="Interaction">
+      <div class="slide-head">
+        <p class="label" data-reveal>The Toofani moment</p>
+        <h2 data-reveal>Unlocked.</h2>
+        <dl class="notes" data-reveal>
+          <dt>What happens</dt>
+          <dd>Each creator gets only one chance to hit the hammer.</dd>
+          <dd>Whoever gets the highest score gets to ask the question first.</dd>
+        </dl>
+      </div>
+      <figure class="zoomable toofani-fig" data-reveal style="--ar: 1"><div class="frame"><img src="/img/toofani-hammer.webp" alt="A Thums Up high striker: the hammer, the pad and the tower of lights" /></div></figure>
+    </section>
+
+    <!-- 19 · THE TOOFANI MOMENT: CREATORS (deck 36–37) -->
+    <section id="toofani-creators" class="slide asks-slide" data-label="The Toofani moment: creators" data-chapter="Interaction">
+      <div class="slide-head">
+        <p class="label" data-reveal>The Toofani moment · examples</p>
+        <h2 data-reveal>The creators.</h2>
+      </div>
+      <ul class="asks" data-list="asks"></ul>
+    </section>
+
+    <!-- 20 · CHAPTER 4: THE 4D REVEAL (deck 38) -->
+    <section id="ch-reveal" class="slide chapter" data-strike data-label="Chapter 4: The 4D reveal" data-chapter="4D reveal">
+      <p class="label" data-reveal>Chapter 4</p>
+      <h2 data-reveal>The <span class="nw">4-dimensional</span> reveal.</h2>
+    </section>
+
+    <!-- 21 · INDIA'S FIRST IMMERSIVE AD LAUNCH (deck 39) -->
+    <section id="immersive" class="slide split immersive" data-label="India’s first immersive ad launch" data-chapter="4D reveal">
+      <div class="slide-head">
+        <p class="label" data-reveal>Ad reveal with a 4D experience</p>
+        <h2 data-reveal>India’s first immersive launch of an ad film.</h2>
+        <dl class="notes" data-reveal>
+          <dt>What happens</dt>
+          <dd>Host and SRK welcome the CEO of Coke on the stage.</dd>
+          <dd>Everyone comes together with thunder-claps, taking the energy to a whole new level, until we feel the toofan in the room.</dd>
+          <dd>SRK then reveals the new ad film, which turns out to be the <b>first immersive ad experience</b>.</dd>
+          <dt>How?</dt>
+          <dd>A wrap-around LED wall synced with spatial thunder acoustics, strobe lightning, wind machines and atmospheric haze: we make the creators feel the ad in real time.</dd>
+          <dt>Production time</dt>
+          <dd>2–3 days</dd>
+        </dl>
+      </div>
+      <figure class="zoomable" data-reveal style="--ar: 1104 / 621"><div class="frame"><img src="/img/immersive.webp" alt="A ballroom audience facing a wrap-around LED wall of thunder, smoke and light" /></div></figure>
+    </section>
+
+    <!-- 22 · THEY FEEL IT (deck 40–42) -->
+    <section id="feel" class="slide feel" data-label="They feel it" data-chapter="4D reveal">
+      <div class="slide-head">
+        <p class="label" data-reveal>The 4D experience</p>
+        <h2 data-reveal>The audience doesn’t just see it, they feel&nbsp;it.</h2>
+      </div>
+      <div class="feel-box"><div class="feel-grid">
+        <figure class="zoomable feel-main" data-reveal><div class="frame"><img src="/img/feel-hero.webp" alt="Reference board: LED wall, haze, wind, strobes and pyro in the ballroom" /></div></figure>
+        <ul class="feel-fx">
+          <li class="zoomable" data-reveal><div class="frame"><img src="/img/feel-wind.webp" alt="Sketch: wind blowing across the seats" /></div><span>Creators experience the wind blowing here.</span></li>
+          <li class="zoomable" data-reveal><div class="frame"><img src="/img/feel-smoke.webp" alt="Sketch: smoke rolling across the seating" /></div><span>Smoke fills across the sitting area.</span></li>
+          <li class="zoomable" data-reveal><div class="frame"><img src="/img/feel-pyro.webp" alt="Sketch: SRK waves as cold pyro fires" /></div><span>Cold pyro on SRK’s entry.</span></li>
+          <li class="zoomable" data-reveal><div class="frame"><img src="/img/feel-lights.webp" alt="Sketch: rigging lights and fans" /></div><span>Lights and wind come together.</span></li>
+        </ul>
+      </div></div>
+    </section>
+
+    <!-- 23 · PACKAGING ON LEVITATING BOARDS (deck 43) -->
+    <section id="packaging" class="slide split packaging" data-label="Packaging reveal" data-chapter="4D reveal">
+      <div class="slide-head">
+        <p class="label" data-reveal>Packaging reveal</p>
+        <h2 data-reveal>SRK &amp; the TCCC official launch the packaging on levitating boards.</h2>
+        <dl class="notes" data-reveal>
+          <dt>What happens</dt>
+          <dd>The host asks SRK and the TCCC official to pick the new cans from the levitating board.</dd>
+          <dd>Both take a sip, and the entire stage lights up to show the new packaging on the LED screen.</dd>
+        </dl>
+      </div>
+      <div class="stack">
+        <figure class="zoomable" data-reveal style="--ar: 1672 / 941"><div class="frame"><img src="/img/pack-levitate.webp" alt="SRK and the TCCC official on stage under SRK × Thums Up, giant cans on the screen" /></div></figure>
+        <figure class="zoomable" data-reveal style="--ar: 1104 / 621"><div class="frame"><img src="/img/pack-sip.webp" alt="A Thums Up can floating above a glowing levitating board" /></div></figure>
+      </div>
+    </section>
+
+    <!-- 24 · LEGACY COLLECTIBLE KIT (deck 44) -->
+    <section id="kit" class="slide split kit" data-label="Legacy collectible kit" data-chapter="4D reveal">
+      <div class="slide-head">
+        <p class="label" data-reveal>A special giveaway, announced by the TCCC official</p>
+        <h2 data-reveal>A legacy collectible kit.</h2>
+        <p class="lede" data-reveal>Every creator gets the signed SRK × Thums Up souvenir to take back home.</p>
+      </div>
+      <div class="pair" style="--w: 1.906">
+        <figure class="zoomable" data-reveal style="--ar: 849 / 675"><div class="frame"><img src="/img/kit-box.webp" alt="An open kit box: a Thums Up jacket and four bottles" /></div></figure>
+        <figure class="zoomable" data-reveal style="--ar: 345 / 532"><div class="frame"><img src="/img/kit-collectible.webp" alt="A cast of SRK's hand holding a Thums Up can, in a glass case" /></div></figure>
+      </div>
+    </section>
+
+    <!-- 25 · YOU, IN THE AD (deck 45) -->
+    <section id="in-ad" class="slide in-ad media" data-label="Creators get the ad, with them in it" data-chapter="4D reveal">
+      <div class="slide-head">
+        <p class="label" data-reveal>Also announced by the TCCC official</p>
+        <h2 data-reveal>Every creator gets the ad, with them&nbsp;in&nbsp;it.</h2>
+      </div>
+      <div class="pair" style="--w: 3.6">
+        <figure data-reveal style="--ar: 16 / 9"><video src="/video/in-ad-1.mp4" poster="/video/in-ad-1.webp" muted loop playsinline preload="none"></video></figure>
+        <figure data-reveal style="--ar: 16 / 9"><video src="/video/in-ad-2.mp4" poster="/video/in-ad-2.webp" muted loop playsinline preload="none"></video></figure>
+      </div>
+    </section>
+
+    <!-- 26 · SRK EXITS (deck 46) -->
+    <section id="srk-exits" class="slide chapter" data-strike data-label="SRK exits" data-chapter="4D reveal">
+      <h2 data-reveal>SRK exits.</h2>
+    </section>
+
+    <!-- 27 · CLOSING ACT, OPTION 1: KR$NA (deck 47) -->
+    <section id="closing-1" class="slide perf" data-strike data-label="Closing act: KR$NA" data-chapter="Closing act">
+      <div class="perf-copy">
+        <div class="slide-head">
+          <p class="label" data-reveal>The closing act · Option 1</p>
+          <h2 data-reveal>KR$NA.</h2>
+        </div>
+        <dl class="notes" data-reveal>
+          <dt>What happens</dt><dd>The host invites the artist on the stage for a quick performance to set the vibe.</dd>
+          <dt>Why KR$NA?</dt><dd>One of India’s most recognised names in Desi Hip-Hop, KR$NA brings hard-hitting rap, sharp lyricism and an unmistakable stage presence. With popular tracks like Ykwim, Hola Amigo, I Guess and Boom Shaka, he commands a massive digital following, making him a powerful choice to set the stage for an electrifying evening.</dd>
+        </dl>
+        <ul class="figs" data-reveal>
+          <li><b>5.7M+</b>monthly Spotify listeners</li>
+          <li><b>850M+</b>YouTube channel views</li>
+          <li><b>1.2B+</b>Spotify catalogue streams</li>
+          <li><b>2.5M+</b>YouTube subscribers</li>
+        </ul>
+      </div>
+      <figure class="zoomable perf-photo" data-reveal style="--ar: 3098 / 3871"><div class="frame"><img src="/img/act-krsna.webp" alt="KR$NA in a varsity jacket" /></div></figure>
+      <figure class="perf-video" data-reveal><video src="/video/act-krsna.mp4" poster="/video/act-krsna.webp" muted loop playsinline preload="none"></video></figure>
+    </section>
+
+    <!-- 28 · CLOSING ACT, OPTION 2: DABZEE (deck 48) -->
+    <section id="closing-2" class="slide perf" data-label="Closing act: Dabzee" data-chapter="Closing act">
+      <div class="perf-copy">
+        <div class="slide-head">
+          <p class="label" data-reveal>The closing act · Option 2</p>
+          <h2 data-reveal>Dabzee.</h2>
+        </div>
+        <dl class="notes" data-reveal>
+          <dt>What happens</dt><dd>The host invites the artist on the stage for a quick performance to set the vibe.</dd>
+          <dt>Why Dabzee?</dt><dd>One of Malayalam hip-hop’s biggest names, Dabzee brings regional pride, youth connect and explosive musical energy. With hits like Illuminati, Manavaalan Thug and Malabari Banger, his music has built an impressive digital following, making him the perfect act to kick-start the celebrations and bring the thunder to Kochi.</dd>
+        </dl>
+        <ul class="figs" data-reveal>
+          <li><b>3.3M+</b>monthly Spotify listeners</li>
+          <li><b>473M+</b>YouTube views on Illuminati</li>
+          <li><b>200M+</b>Spotify streams on Illuminati</li>
+          <li><b>90M+</b>streams for the DELKOCHI EP</li>
+        </ul>
+      </div>
+      <figure class="zoomable perf-photo" data-reveal style="--ar: 1440 / 1920"><div class="frame"><img src="/img/act-dabzee.webp" alt="Dabzee walking through a crowd" /></div></figure>
+      <figure class="perf-video" data-reveal><video src="/video/act-dabzee.mp4" poster="/video/act-dabzee.webp" muted loop playsinline preload="none"></video></figure>
+    </section>
+
+    <!-- 29 · LOOK OF THUNDER (deck 49) -->
+    <section id="look" class="slide look" data-strike data-label="Look of thunder" data-chapter="Venue">
+      <div class="slide-head">
+        <p class="label" data-reveal>Arrival</p>
+        <h2 data-reveal>Look of thunder.</h2>
+      </div>
+      <ol class="steps" style="--w: 4.52">
+        <li class="step zoomable" style="--ar: 1230 / 1278" data-reveal><div class="frame"><img src="/img/look-tunnel.webp" alt="Entry tunnel of lightning arches under the Thums Up logo" /></div><p>Guests walk in through a tunnel of thunder.</p></li>
+        <li class="step zoomable" style="--ar: 2688 / 1512" data-reveal><div class="frame"><img src="/img/look-desk.webp" alt="A Chase the thunder registration desk in the hotel lobby" /></div><p>Creators receive their event access cards/bands at this desk.</p></li>
+        <li class="step zoomable" style="--ar: 1672 / 941" data-reveal><div class="frame"><img src="/img/look-icebox.webp" alt="Fog-covered Thums Up ice box full of bottles" /></div><p>Served ice-cold, straight from a fog-covered Thums Up Ice Box with dry ice.</p></li>
+      </ol>
+    </section>
+
+    <!-- 30 · ACTIVATIONS (deck 50) -->
+    <section id="activations" class="slide look" data-label="Activations" data-chapter="Venue">
+      <div class="slide-head">
+        <p class="label" data-reveal>Installations inside the venue giving creators a chance for a photo op</p>
+        <h2 data-reveal>Activations.</h2>
+      </div>
+      <ol class="steps" style="--w: 3.06">
+        <li class="step zoomable" style="--ar: 409 / 446" data-reveal><div class="frame"><img src="/img/act-chair.webp" alt="A lightning-bolt chair made of Thums Up cans on a lit plinth" /></div><p>A coveted chair made with Thums Up cans set in epoxy/fibre glass.</p></li>
+        <li class="step zoomable" style="--ar: 461 / 322" data-reveal><div class="frame"><img src="/img/act-billboard.webp" alt="Creators posing on a Chase the thunder billboard set" /></div><p>A chance for creators to be on a Thums Up billboard/poster.</p></li>
+        <li class="step zoomable" style="--ar: 481 / 679" data-reveal><div class="frame"><img src="/img/act-wall.webp" alt="An infinity mirror box of lightning with the Thums Up logo" /></div><p>An infinite thunder wall.</p></li>
+      </ol>
+    </section>
+
+    <!-- 31 · GAMES: CHASE THE THUNDER (deck 51) -->
+    <section id="games" class="slide two-acts games" data-label="Games: chase the thunder" data-chapter="Venue">
+      <div class="slide-head">
+        <p class="label" data-reveal>Games</p>
+        <h2 data-reveal>Chase the thunder.</h2>
+      </div>
+      <article class="act" data-reveal>
+        <figure><video src="/video/game-run.mp4" poster="/video/game-run.webp" muted loop playsinline preload="metadata"></video></figure>
+        <div><h3>Run The Thunder</h3><p class="act-sub">Race on the spot against a digital arena.</p>
+          <dl class="notes"><dt>Concept</dt><dd>A high-energy interactive running game where participants race against each other in a Thums Up-branded digital arena, testing their speed and stamina.</dd></dl></div>
+      </article>
+      <article class="act act-land" data-reveal>
+        <figure class="zoomable"><div class="frame"><img src="/img/game-reflex.webp" alt="A creator dodging inside a Thunder Reflex arena gate" /></div></figure>
+        <div><h3>Thunder Reflex</h3>
+          <dl class="notes"><dt>Concept</dt><dd>A high-energy reflex challenge where participants dodge falling obstacles and test their speed, agility and reaction time.</dd></dl></div>
+      </article>
+    </section>
+
+    <!-- 32 · SOCIAL SEEDING (deck 52): one column per click -->
+    <section id="seeding" class="slide seeding" data-strike data-label="Social seeding" data-chapter="Social">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social seeding</p>
+        <h2 data-reveal>Drop day: the film goes live on the masthead.</h2>
+        <p class="lede" data-reveal>Part 2 unlocks at 40M engagements.</p>
+      </div>
+      <ol class="seed">
+        <li class="seed-col">
+          <h3>T–1 night</h3>
+          <ul class="seed-list">
+            <li>Creators post about the IRL experience of the Thunderverse</li>
+            <li>Interaction moments with SRK</li>
+            <li>Exclusive packaging reveal</li>
+          </ul>
+          <p class="note">Embargo rules: creators only post stories that can be picked up by PR pages.</p>
+        </li>
+        <li class="seed-col">
+          <h3>Drop day</h3>
+          <ul class="headlines">
+            <li>SRK breaks bottle on creator’s head during Thums Up launch</li>
+            <li>SRK answers what he chases after being the biggest Bollywood celeb at Thums Up event</li>
+            <li>SRK launches Thums Up 50: India’s first immersive ad film</li>
+            <li>Thums Up gives away 50 casts of SRK’s hand to creators</li>
+            <li>Thums Up launches ad, allows select creators to add their face to the ad</li>
+          </ul>
+        </li>
+        <li class="seed-col">
+          <h3>The week after</h3>
+          <ul class="seed-list">
+            <li>Long-form: Chair Conversations</li>
+            <li>Event aftermovie</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 33 · DISTRIBUTION (deck 53) -->
+    <section id="distribution" class="slide distribution" data-label="Distribution" data-chapter="Social">
+      <div class="slide-head">
+        <p class="label" data-reveal>Social seeding · the pages</p>
+        <h2 data-reveal>Distribution.</h2>
+      </div>
+      <div class="pages">
+        <div data-reveal><h3>Seeding pages</h3><ul><li>Log Kya Sochenge</li><li>Laughtercolours</li><li>Theindiansarcasm</li></ul></div>
+        <div data-reveal><h3>Pap pages</h3><ul><li>Instant Bollywood</li><li>Viral Bhayani</li><li>Manav Manglani</li></ul></div>
+        <div data-reveal><h3>Clipper pages</h3><ul><li>Filmygyan</li><li>Moviefied</li><li>Ultra Bollywood</li></ul></div>
+      </div>
+    </section>
+
+    <!-- 34 · TIMELINE + APPROVALS (deck 54) -->
+    <section id="timeline" class="slide timeline" data-strike data-label="Timeline + approvals" data-chapter="Timeline">
+      <div class="slide-head">
+        <p class="label" data-reveal>From plan to the event</p>
+        <h2 data-reveal>Timeline + approvals.</h2>
+      </div>
+      <ol class="dates" data-reveal>
+        <li><time>22 Dec</time><span>Plan presented to WPP + category team</span></li>
+        <li><time>4 Jan</time><span>Plan approval</span></li>
+        <li class="is-hard"><time>6 Jan</time><span>VR storyboard locked (hard deadline)</span></li>
+        <li><time>6 Jan</time><span>Creator list confirmed</span></li>
+        <li><time>24 Jan</time><span>IIFA announcement</span></li>
+        <li><time>One day prior</time><span>Rehearsals in Kochi</span></li>
+        <li class="is-hard"><time>9 / 10 Feb</time><span>The event</span></li>
+      </ol>
+      <p class="label dates-key" data-reveal><i aria-hidden="true"></i>Red = hard deadline</p>
+    </section>
+
+    <!-- 35 · THANK YOU (deck 55) -->
+    <section id="close" class="slide close" data-strike data-label="Thank you" data-chapter="">
+      <div class="close-logos" data-reveal>
+        <img class="close-logo" src="/img/thums-up-logo.webp" alt="Thums Up" />
+        <span class="close-x" aria-hidden="true">×</span>
+        <img class="close-tsbi" src="/img/tsbi-logo.webp" alt="TSBI, the small big idea" />
+      </div>
+      <h2 class="close-title" data-reveal>Thank you.</h2>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
