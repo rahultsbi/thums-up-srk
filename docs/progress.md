@@ -20,5 +20,12 @@
 - The two in-ad videos (deck 45) have black bars baked in.
 - The packaging (sip) and venue desk pictures show "Thunderland" in small print.
 
-### Not done yet (on the user's word only)
-- Repo ohkrahul/thums-up-srk, Vercel project thums-up-srk, login wiring (viewers on the main /admin, as for the mural cut).
+## 22 Dec 2026: published (user: "push and give me url vercel")
+- Repo: github.com/rahultsbi/thums-up-srk (public, made by the user). First commit d06025f.
+- Vercel project `thums-up-srk`, live at **https://thums-up-srk.vercel.app** (also /storm).
+  - Not Git-connected: Vercel can't link rahultsbi repos ("need admin or write access", as with TACO). Deploy with
+    `vercel deploy --prod` from this folder after each push.
+  - Login on: same Neon DB and Outlook SMTP as the other Thums Up sites (values copied from tsbi-events' development
+    env), own `SESSION_SECRET`. Rows are `site = 'srk'`; they show on thums-up-thunder-land.vercel.app/admin as "srk".
+- Checked: smoke PASS on the production build (vite preview :4191). Live: pages redirect to /login, media get a 401,
+  the login APIs answer (bad email 400; verify reaches the DB); with a session the deck, photos and videos load.
