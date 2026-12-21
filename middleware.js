@@ -1,17 +1,8 @@
-// The lock (Vercel Routing Middleware): the deck, its pictures and videos only reach a signed-in viewer.
-// Pages without a session go to /login; media get a 401. /login, /api and the JS/CSS bundles stay open.
-import { next } from '@vercel/functions';
-import { viewer } from './lib/session.js';
+// The login is off for now (user, 22 Dec): the deck is open to anyone with the link, and old /login links go
+// straight to it. To lock the deck again, restore this file from commit 0b06b0f and put the logout button back in
+// index.html (login.html, api/login and lib/session.js are still in place).
+export const config = { matcher: ['/login', '/login.html'] };
 
-export const config = {
-  matcher: ['/', '/index.html', '/storm', '/red', '/steel', '/admin', '/admin.html', '/img/:path*', '/video/:path*'],
-};
-
-const OPEN = new Set(['/img/thums-up-logo.webp', '/img/bg-lightning.webp']); // the login page's own logo and background
-
-export default async function middleware(request) {
-  const url = new URL(request.url);
-  if (OPEN.has(url.pathname) || (await viewer(request))) return next();
-  if (/^\/(img|video)\//.test(url.pathname)) return new Response('Log in to view this.', { status: 401 });
-  return Response.redirect(new URL(`/login?next=${encodeURIComponent(url.pathname + url.search)}`, url), 307);
+export default function middleware(request) {
+  return Response.redirect(new URL('/', request.url), 307);
 }

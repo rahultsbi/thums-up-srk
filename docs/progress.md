@@ -29,3 +29,10 @@
     env), own `SESSION_SECRET`. Rows are `site = 'srk'`; they show on thums-up-thunder-land.vercel.app/admin as "srk".
 - Checked: smoke PASS on the production build (vite preview :4191). Live: pages redirect to /login, media get a 401,
   the login APIs answer (bad email 400; verify reaches the DB); with a session the deck, photos and videos load.
+
+## 22 Dec 2026: login off (user: "turn off login for this one")
+- middleware.js now only sends /login to the deck; the logout button is gone. The deck, creator photos and videos are
+  open to anyone with the link. Viewer tracking needs a login, so no visits reach /admin. To lock again, restore
+  middleware.js from 0b06b0f and put the logout button back.
+- Login page fix (for when it's back): with the email box focused, autofill showed the browser's light blue under
+  white text. Added an autofill + focus rule and a dark colour scheme for the inputs.

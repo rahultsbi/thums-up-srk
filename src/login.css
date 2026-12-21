@@ -27,6 +27,9 @@ body.login {
 }
 .login input:-webkit-autofill { -webkit-text-fill-color: var(--text); caret-color: var(--text); box-shadow: 0 0 0 40px #050A20 inset; }
 .login input:focus { border-color: var(--bolt); box-shadow: 0 0 0 3px rgba(61, 184, 255, 0.25); }
+/* focus would drop the autofill cover, and the browser's light blue showed under white text */
+.login input:-webkit-autofill:focus { box-shadow: 0 0 0 40px #050A20 inset, 0 0 0 3px rgba(61, 184, 255, 0.25); }
+.login input { color-scheme: dark; }
 #code { font-size: 26px; letter-spacing: 0.45em; text-align: center; padding-left: calc(16px + 0.45em); }
 .login form > button[type='submit'] {
   margin-top: 6px; padding: 14px 16px; border: 0; border-radius: 10px; background: var(--brand); color: #fff;
