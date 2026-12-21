@@ -52,3 +52,6 @@
   Manav Manglani 8.6M, Filmygyan 32.7M, Moviefied (@movifiedbollywood) 874K, Ultra Bollywood 48.1M YouTube
   subscribers (no Instagram account found). Flag to the team to confirm.
 - Checked: 1920 and 1280 shots, phone (opener, meet, distribution), smoke PASS on the dev server (50 clicks).
+- Video partner recommendations (Saurabh: "already existing photographer wala slide rehne dena", i.e. keep the old
+  site's slide): copied from Thunder Land as is (@ww.filmss reel, Neofox Media Sunburn film), after Distribution,
+  label "Shooting the night". 36 slides now.

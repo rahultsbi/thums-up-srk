@@ -295,6 +295,24 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--text-2); }
 .pg small { font-size: clamp(9.5px, 0.72vw, 12px); color: var(--text-2); overflow-wrap: anywhere; }
 .pg .fol { display: grid; font-size: clamp(9.5px, 0.66vw, 11px); } /* the number, then followers / subscribers under it */
 
+/* ---------- Video partners: an Instagram reel and a YouTube film, one height, playing in place ---------- */
+/* the row takes the height left under the heading (however many lines it runs to); --h, the players' height, fits
+   that height less the captions and, with both side by side, the row's width */
+.video-partners { grid-template-rows: auto minmax(0, 1fr); align-content: stretch; }
+.vp-row { container-type: size; display: flex; justify-content: center; align-items: center; gap: 2.4vw; }
+.vp { --h: min(calc(100cqh - 60px), calc((100cqw - 2.4vw) / 2.6)); display: grid; gap: 10px; }
+.vp figcaption { margin: 0; font-size: 13px; color: var(--text-2); width: 0; min-width: 100%; } /* wraps to the player's width, never widens its column */
+.vp figcaption b { color: var(--text); font-weight: 700; margin-right: 6px; }
+.vp figcaption a { color: var(--bolt); }
+.vp-frame { overflow: hidden; border-radius: var(--radius); border: var(--img-frame); box-shadow: var(--card-shadow); background: var(--panel); }
+.vp-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+/* Instagram's player: a 54px header, the reel at 4:5, then likes and a comment box. The box shows the header and the
+   reel; the iframe runs taller and the footer is clipped. ponytail: fixed to Instagram's current embed layout; if it
+   changes, re-measure (header height, 4:5) or show the footer. */
+.vp-ig .vp-frame { height: var(--h); width: calc((var(--h) - 54px) * 0.8); }
+.vp-ig iframe { height: calc(var(--h) + 220px); }
+.vp-yt .vp-frame { height: var(--h); aspect-ratio: 16 / 9; }
+
 /* ---------- Timeline ----------------------------------------------------------------------------------------- */
 .dates { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1.2vw; padding-top: 5vh; }
 .dates::before { content: ''; position: absolute; left: 0; right: 0; top: 2.5vh; height: 2px; background: var(--panel-line); }
@@ -358,6 +376,10 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--text-2); }
 .is-scroll .dates::before { display: none; }
 .is-scroll .dates li { padding-left: 28px; }
 .is-scroll .dates li::before { top: 6px; }
+.is-scroll .vp-row { container-type: normal; flex-direction: column; align-items: stretch; }
+.is-scroll .vp-ig .vp-frame { width: 100%; height: auto; aspect-ratio: 0.713; } /* 350 wide: 54 + 1.25 × 350 tall */
+.is-scroll .vp-ig iframe { height: calc(100% + 220px); }
+.is-scroll .vp-yt .vp-frame { width: 100%; height: auto; }
 .is-scroll .close-logos { flex-wrap: wrap; justify-content: center; }
 
 @media (prefers-reduced-motion: reduce) {
