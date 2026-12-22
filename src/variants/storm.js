@@ -18,7 +18,7 @@ export default {
   },
   strike(tl, el) {
     if (reduced) return;
-    cue(tl, () => sky(bolt, { sound: 0.8 }), 0.02);
+    cue(tl, () => sky(bolt), 0.02); // silent: thunder plays only when the glass breaks (team, 22 Dec)
     tl.fromTo('.flash', { opacity: 0 }, { opacity: 0.5, duration: 0.06, yoyo: true, repeat: 3, ease: 'none' }, 0.02);
     if (!scrollMode) tl.fromTo(el, { x: 0 }, { keyframes: { x: [-9, 7, -4, 2, 0] }, duration: 0.4, ease: 'none' }, 0.04); // a shake on a scrolling page would widen it
   },

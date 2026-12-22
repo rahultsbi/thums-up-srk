@@ -90,3 +90,4 @@
   (client: no long-form); the aftermovie stays, as the team's text didn't cover that column.
 - Immersive ad launch (team: "thoda 3D effect"): the picture leans in 3D like a wrap-around wall, swings in on
   arrival, follows the pointer, and straightens when pointed at so the hover zoom still opens it flat.
+- Sound (team): thunder only when the glass breaks on the opener; the lightning on other slides is silent now.
