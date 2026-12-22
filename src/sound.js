@@ -89,67 +89,6 @@ export function thunder(power = 1) {
   }).start(t);
 }
 
-/** Glass breaking: a burst of noise and bright pings falling away. */
-export function glass() {
-  if (!ready()) return;
-  const t = ac.currentTime;
-  chain(noise(0.5), [filter('highpass', 2500)], (g) => {
-    g.setValueAtTime(0.0001, t);
-    g.exponentialRampToValueAtTime(0.5, t + 0.005);
-    g.exponentialRampToValueAtTime(0.0001, t + 0.45);
-  }).start(t);
-  for (let i = 0; i < 14; i++) {
-    const at = t + Math.random() * 0.35;
-    const o = ac.createOscillator();
-    o.frequency.value = 2200 + Math.random() * 4800;
-    chain(o, [], (g) => {
-      g.setValueAtTime(0.0001, at);
-      g.exponentialRampToValueAtTime(0.06, at + 0.004);
-      g.exponentialRampToValueAtTime(0.0001, at + 0.08 + Math.random() * 0.3);
-    });
-    o.start(at);
-    o.stop(at + 0.5);
-  }
-}
-
-/** An electric zap (tesla coil, red tile). */
-export function zap() {
-  if (!ready()) return;
-  const t = ac.currentTime;
-  const o = ac.createOscillator();
-  o.type = 'sawtooth';
-  o.frequency.setValueAtTime(90, t);
-  o.frequency.linearRampToValueAtTime(60, t + 0.2);
-  chain(o, [filter('lowpass', 1800)], (g) => {
-    g.setValueAtTime(0.0001, t);
-    g.exponentialRampToValueAtTime(0.25, t + 0.01);
-    g.exponentialRampToValueAtTime(0.0001, t + 0.22);
-  });
-  o.start(t);
-  o.stop(t + 0.25);
-  chain(noise(0.2), [filter('bandpass', 3000, 2)], (g) => {
-    g.setValueAtTime(0.25, t);
-    g.exponentialRampToValueAtTime(0.0001, t + 0.18);
-  }).start(t);
-}
-
-/** A short bright blip (points, a safe tile). */
-export function ding(up = 1) {
-  if (!ready()) return;
-  const t = ac.currentTime;
-  const o = ac.createOscillator();
-  o.type = 'triangle';
-  o.frequency.setValueAtTime(880 * up, t);
-  o.frequency.exponentialRampToValueAtTime(1760 * up, t + 0.08);
-  chain(o, [], (g) => {
-    g.setValueAtTime(0.0001, t);
-    g.exponentialRampToValueAtTime(0.12, t + 0.01);
-    g.exponentialRampToValueAtTime(0.0001, t + 0.25);
-  });
-  o.start(t);
-  o.stop(t + 0.3);
-}
-
 /** Play `fn` when a slide timeline passes `pos` going forward only (stepping back through a build stays quiet). */
 const direction = new WeakMap(); // timeline → { last, forward }
 export function cue(tl, fn, pos) {

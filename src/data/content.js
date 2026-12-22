@@ -1,19 +1,19 @@
 // Everything list-shaped in the deck lives here, so a deck edit is a one-line change. Slides that read it: main.js.
 // Deck: "Thums Up 50 SRK Kochi - Black Red.pptx" (22 Dec), visible slides 1–55. Hidden slides 56–76 are not used.
 
-// The evening at a glance (deck 4). to: the slide that shows the moment (none for Host + SRK).
+// The evening at a glance (deck 4, times from the client's feedback, 22 Dec). to: the slide that shows the moment.
 export const moments = [
-  { time: 'Before 19:00', name: 'Arrival', line: 'Creators arrive; receive PR kits and head towards the event', to: 'look' },
-  { time: '19:00 – 19:20', name: 'Host', line: 'Host entertains, sets up the opening act', to: 'host' },
-  { time: '19:20 – 19:40', name: 'Opening act', line: 'An act to set the vibe', to: 'reble' },
-  { time: '19:40 – 20:00', name: 'Thunderverse VR', line: '50 years + the film’s world', to: 'vr' },
-  { time: '20:00 – 20:15', name: 'SRK reveal', line: 'SRK on stage with the host', to: 'vr', srk: true },
-  { time: '20:15 – 20:35', name: 'Host + SRK', line: 'A quick fun set between them', srk: true },
-  { time: '20:35 – 21:00', name: 'Toofani moment', line: '10 creators on stage; interacting with SRK', to: 'toofani', srk: true },
-  { time: '21:00 – 21:15', name: 'Ad reveal with a 4D experience', line: 'SRK + TCCC official: reveal the new ad film', to: 'immersive', srk: true },
-  { time: '21:15 – 21:30', name: 'Packaging reveal', line: 'SRK & TCCC official take a sip from the new can', to: 'packaging', srk: true },
-  { time: '21:30 – 21:45', name: 'Closing act', line: 'A high-energy act leading to the afterparty', to: 'closing-1' },
-  { time: '21:45 onwards', name: 'Takeaway + after party', line: 'Takeaways signed by SRK + the floor opens for DJ', to: 'kit' },
+  { time: '19:00 – 19:30', name: 'Arrival', line: 'Creators walk into the venue', to: 'look' },
+  { time: '19:30 – 19:40', name: 'Host', line: 'Host sets up the mood & the first act', to: 'host' },
+  { time: '19:40 – 20:00', name: 'Act 1', line: 'An act to set the vibe', to: 'reble' },
+  { time: '20:00 – 20:20', name: 'Thunderverse VR', line: 'The VR experience: 50 years + the film’s world', to: 'vr' },
+  { time: '20:20 – 20:30', name: 'SRK on stage', line: 'SRK and the host interact', to: 'vr', srk: true },
+  { time: '20:30 – 21:00', name: 'Creators + SRK', line: 'The creators’ interaction with SRK', to: 'ch-interaction', srk: true },
+  { time: '21:00', name: 'Ad film reveal', line: 'The Thums Up ad film, revealed in an immersive experience', to: 'immersive', srk: true },
+  { time: '21:10', name: 'Packaging reveal', line: 'With the TCCC official', to: 'packaging', srk: true },
+  { time: '21:15', name: 'Creator giveaways', line: 'The TCCC official announces them', to: 'kit', srk: true },
+  { time: '21:20', name: 'Closing act', line: 'SRK exits; the closing act begins', to: 'srk-exits' },
+  { time: '21:40 onwards', name: 'After party', line: 'The DJ takes over' },
 ];
 
 // The creator ecosystem (deck 5). n: the cohort size as the deck states it.

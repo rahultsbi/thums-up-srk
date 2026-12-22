@@ -37,7 +37,7 @@
 - Login page fix (for when it's back): with the email box focused, autofill showed the browser's light blue under
   white text. Added an autofill + focus rule and a dark colour scheme for the inputs.
 
-## 23 Dec 2026: team feedback (Stefy, Saurabh on WhatsApp), local
+## 22 Dec 2026: team feedback (Stefy, Saurabh on WhatsApp), local
 - Opener: February 2027's calendar behind the glass; breaking it rings the 10th in red; the next click zooms into the
   10th and the line ("On 10th of February… the internet will…") comes in over a ghost of it.
 - Teaser: "a night before on social media" in red, so the slide isn't all white.
@@ -55,3 +55,17 @@
 - Video partner recommendations (Saurabh: "already existing photographer wala slide rehne dena", i.e. keep the old
   site's slide): copied from Thunder Land as is (@ww.filmss reel, Neofox Media Sunburn film), after Distribution,
   label "Shooting the night". 36 slides now.
+
+## 22 Dec 2026: client feedback, first five fixes (team: "yeh karde tab tak"), local
+- Sound: the glass-break noise is gone; thunder is the only sound (opener and chapter strikes). The unused zap and
+  ding sounds went with it.
+- Run of show: the client's times (19:00 arrival → 21:40 DJ, after party). SRK is on stage 20:20 – 21:20, about an
+  hour (moments 05–09), not 1.5 hours.
+- Immersive ad launch: production time is set-up 2–3 days and the VR video 40 days (was "2–3 days").
+- Ranveer and the creator's take play side by side, frame by frame: Ranveer's clip ran 48 frames (1.92 s) ahead, so
+  `extract-deck.py` trims those off (TRIM); both are now 17.76 s, cut for cut, and the slide keeps the right video on
+  the left one's clock (gap measured at ≤ 0.002 s through a loop).
+- Timeline: plan + cost approval 28 Dec; VR storyboard (hard deadline) and creator list approval 4 Jan.
+- Waiting on the revised deck (Saurabh) for the rest: the revised Thunderverse flow and new slides, the Toofani moment
+  as a VT, no stage performance, Thums Up news first in post-event PR, no long-form content the week after, and
+  whether Ultra Bollywood is a clipper page.

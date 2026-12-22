@@ -42,7 +42,18 @@ function frames(tl, el) {
   });
 }
 
-const own = { open: open.build, ecosystem: counts, vr: frames, meet: steps, seeding: steps };
+/** Ranveer's ad and the creator's take, side by side: the same length (extract-deck.py TRIM), started and looped
+ * together, and the right one is pulled back onto the left one's clock, so every cut lands on the same frame. */
+function inSync(tl, el) {
+  const [a, b] = el.querySelectorAll('video');
+  const pull = () => {
+    if (!b.paused && Math.abs(b.currentTime - a.currentTime) > 0.1) b.currentTime = a.currentTime;
+  };
+  a.addEventListener('timeupdate', pull);
+  return () => a.removeEventListener('timeupdate', pull);
+}
+
+const own = { open: open.build, ecosystem: counts, vr: frames, meet: steps, seeding: steps, 'in-ad': inSync };
 
 /** Videos run only while their slide is on; a long reel loads only when its slide is near. */
 function videos(tl, el) {

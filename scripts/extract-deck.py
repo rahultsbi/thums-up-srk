@@ -92,6 +92,9 @@ VID = {  # deck video → site asset
     'media4.mp4': 'act-krsna', 'media5.mp4': 'act-dabzee', 'media6.mp4': 'game-run',
 }
 CROP = {}
+# seconds cut off the start: Ranveer's ad (in-ad-1) runs 48 frames ahead of the creator version (in-ad-2); trimmed,
+# the two are the same length and match cut for cut, so they play side by side frame by frame (client, 23 Dec)
+TRIM = {'in-ad-1': 1.92}
 POSTER_AT = {}  # seconds; else 0.5
 
 def main(pptx, ffmpeg, only=()):
@@ -114,7 +117,7 @@ def main(pptx, ffmpeg, only=()):
             open(raw, 'wb').write(z.read('ppt/media/' + src))
             out = f'public/video/{name}.mp4'
             # ≤ 1280 on the long edge, H.264 for every browser, no audio (they play muted), fast start
-            vf = CROP.get(name, '') + "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))'"
+            vf = (f'trim=start={TRIM[name]},setpts=PTS-STARTPTS,' if name in TRIM else '') + CROP.get(name, '') + "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))'"
             subprocess.run([ffmpeg, '-y', '-loglevel', 'error', '-i', raw, '-vf', vf, '-c:v', 'libx264', '-crf', '28',
                             '-preset', 'slow', '-pix_fmt', 'yuv420p', '-an', '-movflags', '+faststart', out], check=True)
             subprocess.run([ffmpeg, '-y', '-loglevel', 'error', '-ss', str(POSTER_AT.get(name, 0.5)), '-i', out, '-frames:v', '1', '-q:v', '4',
