@@ -275,7 +275,7 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--text-2); }
 /* ---------- Toofani moment ---------------------------------------------------------------------------- */
 .toofani { grid-template-columns: minmax(0, 1fr) auto; }
 .toofani h2 { font-size: clamp(64px, 8vw, 170px); }
-.toofani-fig .frame { height: min(70vh, 44vw); aspect-ratio: 9 / 16; } /* the team's VT (portrait), 22 Dec */
+.toofani-fig .frame { height: min(calc(100vh - var(--hdr) - 20vh), 44vw); aspect-ratio: var(--ar); } /* the team's five-step picture, 22 Dec */
 .asks { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); gap: 1.4vh 1.6vw; min-height: 0; }
 .asks li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1vw; align-items: center; min-height: 0; padding: 1vh 1.2vw 1vh 1vh; border-radius: var(--radius); background: var(--panel); box-shadow: inset 0 0 0 1px var(--panel-line); }
 .asks img { height: min(11vh, 6vw); aspect-ratio: 1; object-fit: cover; border-radius: calc(var(--radius) * 0.7); }
