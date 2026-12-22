@@ -68,21 +68,35 @@ function caps(tl, el) {
     .fromTo(line, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out', immediateRender: true }, 'sum+=0.7');
 }
 
-/** Immersive ad launch (team: "thoda 3D effect"): the picture leans in 3D like the wrap-around wall it shows, swings
- * in as the slide arrives and follows the pointer around the slide. It straightens the moment it's pointed at, so
- * the hover zoom (on .frame, inside) opens it flat. Deck mode with motion only; the phone page keeps it flat. */
+/** Immersive ad launch (team: "thoda 3D effect", then "zoom nikaal" and "lights, some smoke… kuch kar"): the frame
+ * leans in 3D like the wrap-around wall it shows, swings in on arrival and follows the pointer; the picture's own truss
+ * lights twinkle, beams sweep, the fountains spark, the haze drifts and the wall flashes (CSS, .fx in base.css).
+ * The pose sits on .frame, not the figure: the entrance tween on the figure puts back its saved transform when it
+ * starts, which wiped a pose set on the figure (phones and reduced motion never saw it: "nahi dikh raha"). */
+const pc = (v) => `${v}%`;
+const FX = [ // positions measured on immersive.webp, in % of its width / height
+  ...[[4.6, 18.2], [30.7, 17.7], [69.2, 17.7], [95.4, 18.3], [11.1, 22.9], [88.9, 22.9], [15.4, 25.2], [84.5, 25.1],
+    [35.8, 25.5], [64.2, 25.5], [47.3, 27.7], [52.6, 27.7]].map(([x, y]) => ['light', x, y]),
+  ...[[30.7, 17.7, -40, -6], [69.2, 17.7, 40, 6], [4.6, 18.2, -58, -28], [95.4, 18.3, 58, 28]].map(([x, y, a, b]) => ['beam', x, y, `--a:${a}deg;--b:${b}deg`]),
+  ...[31.3, 38.7, 41.2, 42.6, 44.1, 55.9, 57.3, 58.8, 61.3, 68.7].map((x) => ['spark', x, 68]),
+  ...[[24, 47], [78, 47], [50, 62]].map(([x, y]) => ['smoke', x, y]),
+  ['flash', 50, 44],
+];
+const fx = () => `<div class="fx" aria-hidden="true">${FX.map(([k, x, y, more = ''], i) =>
+  `<i class="fx-${k}" style="left:${pc(x)};top:${pc(y)};--t:${(1.3 + ((i * 0.37) % 1.7)).toFixed(2)}s;--d:-${((i * 0.53) % 2.4).toFixed(2)}s;${more}"></i>`).join('')}</div>`;
+
 function lean(tl, el) {
+  const frame = el.querySelector('.frame');
+  if (!frame.querySelector('.fx')) frame.insertAdjacentHTML('beforeend', fx());
+  const rest = scrollMode ? { rotationY: -12, rotationX: 5 } : { rotationY: -22, rotationX: 7 };
+  gsap.set(frame, { transformPerspective: 900, ...rest });
   if (scrollMode || reduced) return;
-  const fig = el.querySelector('figure');
-  const rest = { rotationY: -22, rotationX: 7 };
-  const tilt = (v, duration = 0.6) => gsap.to(fig, { ...v, duration, ease: 'power2.out', overwrite: 'auto' });
-  gsap.fromTo(fig, { transformPerspective: 900, rotationY: -48, rotationX: 14 }, { ...rest, duration: 1.6, delay: 0.25, ease: 'power3.out' });
+  gsap.fromTo(frame, { rotationY: -48, rotationX: 14 }, { ...rest, duration: 1.6, delay: 0.25, ease: 'power3.out' });
   const ctl = new AbortController();
-  addEventListener('pointermove', (e) => {
-    if (fig.matches(':hover')) return;
-    tilt({ rotationY: rest.rotationY + (e.clientX / innerWidth - 0.5) * 18, rotationX: rest.rotationX - (e.clientY / innerHeight - 0.5) * 10 });
-  }, { signal: ctl.signal });
-  fig.addEventListener('pointerenter', () => tilt({ rotationY: 0, rotationX: 0 }, 0.14), { signal: ctl.signal });
+  addEventListener('pointermove', (e) => gsap.to(frame, {
+    rotationY: rest.rotationY + (e.clientX / innerWidth - 0.5) * 18, rotationX: rest.rotationX - (e.clientY / innerHeight - 0.5) * 10,
+    duration: 0.6, ease: 'power2.out', overwrite: 'auto',
+  }), { signal: ctl.signal });
   return () => ctl.abort();
 }
 

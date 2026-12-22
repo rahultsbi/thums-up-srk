@@ -91,3 +91,11 @@
 - Immersive ad launch (team: "thoda 3D effect"): the picture leans in 3D like a wrap-around wall, swings in on
   arrival, follows the pointer, and straightens when pointed at so the hover zoom still opens it flat.
 - Sound (team): thunder only when the glass breaks on the opener; the lightning on other slides is silent now.
+- Thunderverse VR (team): frames 4 and 5 swapped, 6–9 removed (and their pictures), 10 straight after: six frames now.
+- Immersive 3D, fix (team: "nahi dikh raha kuch difference"): the lean was wiped on phones and with Windows animation
+  effects off (the entrance tween on the figure puts back its saved transform when it starts). The pose now sits on
+  the inner .frame, so it shows everywhere (gentler on phones). Zoom removed on this picture (team: "zoom nikaal").
+- Immersive picture comes alive (team: "lights, some smoke… kuch kar"): its truss lights twinkle, four beams sweep,
+  the fountains spark, the haze drifts and the LED wall flashes (CSS layer; beams, haze and flash off with reduced motion).
+- Toofani unlocked (team: copy the deck text): first line added, "We play an AV on how the creators were selected in
+  each weight category…" (read from the screenshot; not in the deck file on disk).
