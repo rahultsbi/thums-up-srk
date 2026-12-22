@@ -292,8 +292,6 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--text-2); }
 .seed-list { display: grid; gap: 1.4vh; }
 .seed-list li { display: flex; gap: 12px; align-items: baseline; font-size: clamp(14px, 1.05vw, 18px); line-height: 1.4; }
 .seed-list li::before { content: ''; width: 10px; height: 15px; flex: none; background: var(--bolt); clip-path: polygon(60% 0, 0 58%, 42% 58%, 30% 100%, 100% 38%, 56% 38%); }
-.headlines { display: grid; gap: 1vh; }
-.headlines li { padding: 1.2vh 1vw; border-left: 3px solid var(--brand); border-radius: 0 8px 8px 0; background: rgba(255, 255, 255, 0.04); font-weight: 700; font-size: clamp(13px, 0.95vw, 16px); line-height: 1.35; }
 .pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6vw; }
 .pg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1vw; }
 .pg li { display: grid; gap: 3px; justify-items: center; align-content: start; text-align: center; }

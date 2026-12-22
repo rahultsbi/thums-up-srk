@@ -84,3 +84,7 @@
   which leaves out the pedestal's old "Thums Up Thunderland" logo and the image generator's sparkle mark.
 - Host: a second options slide (team): Sahil Shah (278K) and Gursimran Khamba (208K), with their styles and photos as
   sent. 38 slides now.
+- Social seeding (team's new copy): "T–1 night: the tease" (IRL stories, SRK sneak peeks, packaging reveal, X trend
+  seed, conversation peg, embargo) and "Drop day: the storm" (Thums Up news first, as the client asked; masthead,
+  conversation pegs, X trend, UGC leg, the 50 hand casts). The week after: long-form Chair Conversations dropped
+  (client: no long-form); the aftermovie stays, as the team's text didn't cover that column.
