@@ -1,5 +1,5 @@
 import gsap from 'gsap';
-import { slide, go, config, scrollMode } from '../deck.js';
+import { slide, go, config, scrollMode, reduced } from '../deck.js';
 import { hoverZoom } from '../zoom.js';
 import * as open from './open.js';
 
@@ -68,7 +68,25 @@ function caps(tl, el) {
     .fromTo(line, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out', immediateRender: true }, 'sum+=0.7');
 }
 
-const own = { open: open.build, ecosystem: counts, vr: frames, meet: steps, seeding: steps, 'in-ad': inSync, what: caps };
+/** Immersive ad launch (team: "thoda 3D effect"): the picture leans in 3D like the wrap-around wall it shows, swings
+ * in as the slide arrives and follows the pointer around the slide. It straightens the moment it's pointed at, so
+ * the hover zoom (on .frame, inside) opens it flat. Deck mode with motion only; the phone page keeps it flat. */
+function lean(tl, el) {
+  if (scrollMode || reduced) return;
+  const fig = el.querySelector('figure');
+  const rest = { rotationY: -22, rotationX: 7 };
+  const tilt = (v, duration = 0.6) => gsap.to(fig, { ...v, duration, ease: 'power2.out', overwrite: 'auto' });
+  gsap.fromTo(fig, { transformPerspective: 900, rotationY: -48, rotationX: 14 }, { ...rest, duration: 1.6, delay: 0.25, ease: 'power3.out' });
+  const ctl = new AbortController();
+  addEventListener('pointermove', (e) => {
+    if (fig.matches(':hover')) return;
+    tilt({ rotationY: rest.rotationY + (e.clientX / innerWidth - 0.5) * 18, rotationX: rest.rotationX - (e.clientY / innerHeight - 0.5) * 10 });
+  }, { signal: ctl.signal });
+  fig.addEventListener('pointerenter', () => tilt({ rotationY: 0, rotationX: 0 }, 0.14), { signal: ctl.signal });
+  return () => ctl.abort();
+}
+
+const own = { immersive: lean, open: open.build, ecosystem: counts, vr: frames, meet: steps, seeding: steps, 'in-ad': inSync, what: caps };
 
 /** Videos run only while their slide is on; a long reel loads only when its slide is near. */
 function videos(tl, el) {
