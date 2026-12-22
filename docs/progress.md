@@ -99,3 +99,4 @@
   the fountains spark, the haze drifts and the LED wall flashes (CSS layer; beams, haze and flash off with reduced motion).
 - Toofani unlocked (team: copy the deck text): first line added, "We play an AV on how the creators were selected in
   each weight category…" (read from the screenshot; not in the deck file on disk).
+- Timeline (team): rehearsals in Kochi "One day prior" → "Three days prior".
