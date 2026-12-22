@@ -62,6 +62,11 @@ export const hosts = [
   { name: 'Rohan Joshi', img: 'host-rohan-joshi', followers: 0.925, style: 'Pop-culture satire, corporate panels/keynotes, stage writing' },
   { name: 'Raunaq Rajjani', img: 'host-raunaq-rajjani', followers: 0.247, style: 'Panel/talk-show hosting, crowd work, clean observational comedy' },
 ];
+// Two more options (team, 22 Dec, with photos and counts)
+export const hostsMore = [
+  { name: 'Sahil Shah', img: 'host-sahil-shah', followers: 0.278, style: 'High-energy hosting, spontaneous crowd work, witty banter, interactive panel discussions and quirky observational comedy' },
+  { name: 'Gursimran Khamba', img: 'host-gursimran-khamba', followers: 0.208, style: 'Pop-culture satire, sharp social commentary, panel discussions, witty stage writing and unapologetic humour' },
+];
 
 // The Toofani moment: ten creators and what each asks of SRK (deck 36–37, in the order of deck 37)
 export const asks = [

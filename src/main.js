@@ -8,7 +8,7 @@ import * as slides from './sections/slides.js';
 import './variants/storm.css';
 import storm from './variants/storm.js';
 import * as track from './track.js';
-import { moments, cohorts, creators, hosts, asks, pages, slug, creatorByName, fmtFollowers } from './data/content.js';
+import { moments, cohorts, creators, hosts, hostsMore, asks, pages, slug, creatorByName, fmtFollowers } from './data/content.js';
 
 // One look: Storm Night, as on the Thunder Land site. / and /storm serve this page (vercel.json).
 
@@ -16,6 +16,7 @@ const pad = (i) => String(i + 1).padStart(2, '0');
 const photo = (name) => `<img src="/img/cr-${slug(name)}.webp" alt="" loading="lazy" />`;
 const crew = (list) => list.map((c) => `<li data-reveal>${photo(c.name)}<b>${c.name}</b><small>@${c.handle}</small><span class="fol"><i>${fmtFollowers(c.followers)}</i> followers</span></li>`).join('');
 const pop = creators.filter((c) => c.cohort === 'pop');
+const hostCards = (list) => list.map((h) => `<li data-reveal><figure class="frame"><img src="/img/${h.img}.webp" alt="" /></figure><div><h3>${h.name}</h3><p class="fol"><i>${fmtFollowers(h.followers)}</i> Instagram followers</p><dl class="notes"><dt>Style</dt><dd>${h.style}</dd></dl></div></li>`).join('');
 const lists = {
   moments: () => moments.map((m, i) => {
     const inner = `<span class="m-n">${pad(i)}</span><time>${m.time}</time><b>${m.name}</b><span class="m-line">${m.line}</span>`;
@@ -28,7 +29,8 @@ const lists = {
   'crew-friends': () => crew(creators.filter((c) => c.cohort === 'friends')),
   'crew-thrill': () => crew(creators.filter((c) => c.cohort === 'thrill')),
   pages: () => pages.map(([group, list]) => `<div data-reveal><h3>${group}</h3><ul class="pg">${list.map((p) => `<li><img src="/img/pg-${p.img}.webp" alt="" /><b>${p.name}</b><small>@${p.handle}${p.yt ? ' · YouTube' : ''}</small><span class="fol"><i>${fmtFollowers(p.followers)}</i> ${p.yt ? 'subscribers' : 'followers'}</span></li>`).join('')}</ul></div>`).join(''),
-  hosts: () => hosts.map((h) => `<li data-reveal><figure class="frame"><img src="/img/${h.img}.webp" alt="" /></figure><div><h3>${h.name}</h3><p class="fol"><i>${fmtFollowers(h.followers)}</i> Instagram followers</p><dl class="notes"><dt>Style</dt><dd>${h.style}</dd></dl></div></li>`).join(''),
+  hosts: () => hostCards(hosts),
+  'hosts-more': () => hostCards(hostsMore),
   asks: () => asks.map(([name, ask]) => `<li data-reveal>${photo(name)}<div><b>${name}</b> <small>@${creatorByName(name).handle}</small><p>${ask}</p></div></li>`).join(''),
 };
 

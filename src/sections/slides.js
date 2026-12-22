@@ -53,7 +53,22 @@ function inSync(tl, el) {
   return () => a.removeEventListener('timeupdate', pull);
 }
 
-const own = { open: open.build, ecosystem: counts, vr: frames, meet: steps, seeding: steps, 'in-ad': inSync };
+/** What is Thunderverse: each bottle cap lands on a click, then "= The Thunderverse" wipes in with the line. */
+function caps(tl, el) {
+  const caps = [...el.querySelectorAll('.what-cap')];
+  const sum = el.querySelector('.what-sum');
+  const line = el.querySelector('.what-line');
+  caps.forEach((cap, i) => {
+    const at = 'cap' + i;
+    tl.addLabel(at, i ? '>' : tl.duration()) // the first stop waits for the whole entrance
+      .fromTo(cap, { opacity: 0, scale: 0.35, rotation: -150 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.8, ease: 'back.out(1.4)', immediateRender: true }, at);
+  });
+  tl.addLabel('sum', '>')
+    .fromTo(sum, { opacity: 0, clipPath: 'inset(0% 100% 0% 0%)' }, { opacity: 1, clipPath: 'inset(0% 0% 0% 0%)', duration: 1.1, ease: 'power3.inOut', immediateRender: true }, 'sum')
+    .fromTo(line, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out', immediateRender: true }, 'sum+=0.7');
+}
+
+const own = { open: open.build, ecosystem: counts, vr: frames, meet: steps, seeding: steps, 'in-ad': inSync, what: caps };
 
 /** Videos run only while their slide is on; a long reel loads only when its slide is near. */
 function videos(tl, el) {

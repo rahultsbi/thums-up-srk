@@ -73,3 +73,14 @@
   Peak Cinema @peakcinema.on 107K, Thalaiver Version @thalaiver_versions 226K in. Pictures and counts from the
   profile screenshots the team sent (WPF 126K there; the link preview said 127K).
 - Title slide: "India's Top 50 creators" (was "50 top"); "Shah Rukh Khan" spelt the client's way everywhere.
+- Toofani moment, unlocked (team: "photo nikaal ke video daalna hai"): the hammer photo is out; the team's VT
+  (`521c220b….mp4`, 25 s portrait, a creator on a high striker) plays in its place, muted like every video here.
+- Reble, KR$NA, Dabzee: "What happens" now reads "The host invites the artist for a quick act to set the vibe."
+- New slide after the title, "What is Thunderverse?" (team): their "The Ultimate Launch" art (bottle caps: 50 creators
+  + 50 years of Thums Up + the film launch = The Thunderverse). Split into layers (art with the caps and the sum
+  painted out, each cap, the sum) so each cap lands on a click; then "= The Thunderverse" wipes in with "Where
+  creators don't just watch the launch, they live it." 37 slides now.
+- Packaging: the team's two new pictures. The bottle-on-the-board one is cropped to the bottle over the glowing top,
+  which leaves out the pedestal's old "Thums Up Thunderland" logo and the image generator's sparkle mark.
+- Host: a second options slide (team): Sahil Shah (278K) and Gursimran Khamba (208K), with their styles and photos as
+  sent. 38 slides now.
