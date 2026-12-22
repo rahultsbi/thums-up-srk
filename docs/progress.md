@@ -103,3 +103,4 @@
 - VR frame 3 (team): new picture, hands reaching toward the decades (1977 to now); Gemini sparkle painted out.
 - VR (team: "remove the 2nd and use the 3rd… both are same img"): corridor picture (vr-02) removed; steps 2 and 3 both show the hands picture. Six lines kept.
 - Toofani unlocked (team: "video nikaal de, let's add an image here"): the VT is replaced by the team's five-step picture (10 groups, the challenge, score reveal, 10 winners, all 10 with SRK). Zoom kept so the captions can be read.
+- Login ON again (user, 22 Dec: "make it email otp just like we did in others"): middleware.js restored from before 3e8268c, logout button back. Viewers write to the shared DB as site "srk" and show on thums-up-thunder-land /admin under All.
