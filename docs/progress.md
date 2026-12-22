@@ -101,3 +101,4 @@
   each weight category…" (read from the screenshot; not in the deck file on disk).
 - Timeline (team): rehearsals in Kochi "One day prior" → "Three days prior".
 - VR frame 3 (team): new picture, hands reaching toward the decades (1977 to now); Gemini sparkle painted out.
+- VR (team: "remove the 2nd and use the 3rd… both are same img"): corridor picture (vr-02) removed; steps 2 and 3 both show the hands picture. Six lines kept.

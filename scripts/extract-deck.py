@@ -57,7 +57,7 @@ IMG = {  # deck media → site asset (max edge px). Numbering of "Thums Up 50 SR
     'image55.png': ('host-raunaq-rajjani', 600),
     'image58.jpeg': ('act-reble', 900),
     'image59.png': ('vr-01', 1920),
-    'image60.png': ('vr-02', 1920),
+    # vr-02 dropped (team, 22 Dec): steps 2 and 3 share vr-03-hands
     # vr-03: the team's new picture (22 Dec), not from the deck
     'image62.png': ('vr-04', 1920),
     'image63.png': ('vr-05', 1920),
