@@ -1,6 +1,6 @@
 # Thums Up: The Thunderverse (SRK, Kochi): pitch site
 
-50 years of Thums Up ft. Shahrukh Khan and 50 creators, Grand Hyatt Kochi, 9/10 Feb 2027. Same format as the
+50 years of Thums Up ft. Shah Rukh Khan and 50 creators, Grand Hyatt Kochi, 9/10 Feb 2027. Same format as the
 Thunder Land site (`D:/ecco/thums-up`, Storm Night look), rebuilt from `D:\ecco\Thums Up 50 SRK Kochi - Black Red.pptx`,
 visible slides 1–55 only. Hidden slides 56–76 (budget included) are never used.
 Planned URL: https://thums-up-srk.vercel.app (not deployed yet).

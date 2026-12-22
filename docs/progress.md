@@ -72,3 +72,4 @@
 - Distribution, clipper pages (Stefy): Filmygyan, Moviefied and Ultra Bollywood out; WPF @watchperfectfilms 127K,
   Peak Cinema @peakcinema.on 107K, Thalaiver Version @thalaiver_versions 226K in. Pictures and counts from the
   profile screenshots the team sent (WPF 126K there; the link preview said 127K).
+- Title slide: "India's Top 50 creators" (was "50 top"); "Shah Rukh Khan" spelt the client's way everywhere.
