@@ -100,3 +100,4 @@
 - Toofani unlocked (team: copy the deck text): first line added, "We play an AV on how the creators were selected in
   each weight category…" (read from the screenshot; not in the deck file on disk).
 - Timeline (team): rehearsals in Kochi "One day prior" → "Three days prior".
+- VR frame 3 (team): new picture, hands reaching toward the decades (1977 to now); Gemini sparkle painted out.

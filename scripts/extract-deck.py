@@ -58,7 +58,7 @@ IMG = {  # deck media → site asset (max edge px). Numbering of "Thums Up 50 SR
     'image58.jpeg': ('act-reble', 900),
     'image59.png': ('vr-01', 1920),
     'image60.png': ('vr-02', 1920),
-    'image61.png': ('vr-03', 1920),
+    # vr-03: the team's new picture (22 Dec), not from the deck
     'image62.png': ('vr-04', 1920),
     'image63.png': ('vr-05', 1920),
     'image68.jpeg': ('vr-10', 1920),
