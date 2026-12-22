@@ -69,3 +69,6 @@
 - Waiting on the revised deck (Saurabh) for the rest: the revised Thunderverse flow and new slides, the Toofani moment
   as a VT, no stage performance, Thums Up news first in post-event PR, no long-form content the week after, and
   whether Ultra Bollywood is a clipper page.
+- Distribution, clipper pages (Stefy): Filmygyan, Moviefied and Ultra Bollywood out; WPF @watchperfectfilms 127K,
+  Peak Cinema @peakcinema.on 107K, Thalaiver Version @thalaiver_versions 226K in. Pictures and counts from the
+  profile screenshots the team sent (WPF 126K there; the link preview said 127K).

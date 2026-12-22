@@ -78,12 +78,13 @@ export const asks = [
 ];
 
 // Distribution (deck 53 names the pages only). Handles, profile pictures and follower counts are ours, from public
-// trackers (instastatistics, Qoruz, YouTube) on 22 Dec 2026. Ultra Bollywood is a YouTube channel (no Instagram found).
+// trackers (instastatistics, Qoruz) on 22 Dec 2026. Clipper pages: the team's picks (22 Dec); pictures and counts from
+// the profile screenshots they sent.
 const pg = (name, handle, img, followers, yt = false) => ({ name, handle, img, followers, yt });
 export const pages = [
   ['Seeding pages', [pg('Log Kya Sochenge', 'log.kya.sochenge', 'log-kya-sochenge', 7.1), pg('Laughter Colours', 'laughtercolours', 'laughter-colours', 4.1), pg('The Indian Sarcasm', 'theindiansarcasm', 'the-indian-sarcasm', 3.5)]],
   ['Pap pages', [pg('Instant Bollywood', 'instantbollywood', 'instant-bollywood', 45.9), pg('Viral Bhayani', 'viralbhayani', 'viral-bhayani', 16), pg('Manav Manglani', 'manav.manglani', 'manav-manglani', 8.6)]],
-  ['Clipper pages', [pg('Filmygyan', 'filmygyan', 'filmygyan', 32.7), pg('Moviefied', 'movifiedbollywood', 'moviefied', 0.874), pg('Ultra Bollywood', 'UltraBollywood', 'ultra-bollywood', 48.1, true)]],
+  ['Clipper pages', [pg('WPF', 'watchperfectfilms', 'wpf', 0.126), pg('Peak Cinema', 'peakcinema.on', 'peak-cinema', 0.107), pg('Thalaiver Version', 'thalaiver_versions', 'thalaiver-versions', 0.226)]],
 ];
 
 export const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
